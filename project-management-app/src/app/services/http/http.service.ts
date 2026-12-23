@@ -10,7 +10,7 @@ type ErrorCode = 'BOARD' | 'COLUMN' | 'TASK' | 'POINT' | 'PROFILE' | 'DELETE_USE
 export class HttpService {
   public httpRequestPending = signal<boolean>(false);
 
-  private serverUrl = 'https://striped-ship-production.up.railway.app';
+  private serverUrl = 'https://pma-backend-cyberalex-prod.up.railway.app';
   private httpOptions = {
     headers: new HttpHeaders({
       'accept': 'application/json',
